@@ -43,11 +43,11 @@ const run = async (iteration = 0) => {
     for (const day of days) {
       const { solutions, runExamples, path } = await getSolutions(year, day, iteration);
       const rawInput = await getInut(year, day);
-			if (parsedArgs['include-examples']) {
+			if (parsedArgs['run-examples']) {
 				if (runExamples) {
 					await runExamples();
 				} else {
-					console.warn(`WARN: argument 'include-examples' is true, but function 'runExamples' does not exists!`);
+					console.warn(`WARN: argument 'run-examples' is true, but function 'runExamples' does not exists!`);
 				}
 			}
 
